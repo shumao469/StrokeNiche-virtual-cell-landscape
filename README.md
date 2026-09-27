@@ -1,13 +1,40 @@
 # StrokeNiche virtual-cell landscape
 
-**Spatial counterfactual gene-programme sensitivity in ischaemic stroke**
+**Spatial gene-programme sensitivity and baseline-conditioned response modelling**
 
 Reusable code, research-script provenance, and a white-background interactive
 explorer for visualizing precomputed gene/pathway and drug-mechanism perturbation proxies in
 the StrokeNiche virtual-cell landscape.
 
-> **Scope.** Outputs are computational counterfactuals and evidence summaries.
-> Version 0.3.0 adds the transparent StrokeNiche spatial-context extension and the
+## Measured-response release 0.4.0
+
+The original spatial explorer, graph-context operators, gene/drug-proxy views and
+research-script provenance remain available. New components add:
+
+- `ContextResponse`: a portable population-response model with a condition mean,
+  baseline-context kernel correction, optional split-control fitting and
+  non-negative mean-preserving projection;
+- four frozen GSE186301 donor-holdout checkpoints, exact selected parameters and
+  baseline-only inference (known conditions, exact 500-gene panel per checkpoint);
+- three task-specific benchmark tables, all 17 stimulation method/configuration
+  results, 14,000 gene-level observed/predicted changes and seven vector previews;
+- two Streamlit pages: **Response evidence** and **Baseline response predictor**.
+
+The response branch learns measured expression outcomes. Its context is a baseline
+cell population, **not spatial adjacency**. The mouse tissue-state branch and human
+response tasks have separate inputs and evidence. Unknown-drug, unseen-target and
+stroke-treatment efficacy prediction are not supported by these checkpoints.
+
+Read the [response model card and equations](docs/RESPONSE_MODEL_CARD.md) and
+[source and reproduction notes](docs/RESPONSE_RELEASE.md).
+
+There is no public Streamlit deployment recorded in this repository. Launch locally
+with the command below or deploy this same entry point on an approved host. A GitHub
+push updates app code; it does not by itself create a hosted URL.
+
+## Spatial sensitivity release 0.3.0
+
+Version 0.3.0 adds the transparent StrokeNiche spatial-context extension and the
 final numerical editing operators without removing the original explorer,
 research-script provenance or white-background figure workflow. The public API
 now includes:

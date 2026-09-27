@@ -1,0 +1,271 @@
+{
+  "version": "0.4.0",
+  "frozen_date": "2026-09-26",
+  "packaged_date": "2026-09-27",
+  "models": [
+    {
+      "held_out_donor": "SFC180-01-01",
+      "file": "models/SFC180-01-01.npz",
+      "parameters": {
+        "enabled": false,
+        "rho": 0.0,
+        "penalty": 1.0,
+        "amplitude": 1.0,
+        "inner_mse": 0.04218351403358611,
+        "shape": "diagonal_1.0"
+      }
+    },
+    {
+      "held_out_donor": "SFC841-03-01",
+      "file": "models/SFC841-03-01.npz",
+      "parameters": {
+        "enabled": true,
+        "rho": 4.0,
+        "penalty": 0.1,
+        "amplitude": 1.0,
+        "inner_mse": 0.05180636230596165,
+        "shape": "diagonal_0.5"
+      }
+    },
+    {
+      "held_out_donor": "SFC854-03-02",
+      "file": "models/SFC854-03-02.npz",
+      "parameters": {
+        "enabled": true,
+        "rho": 1.0,
+        "penalty": 0.1,
+        "amplitude": 1.0,
+        "inner_mse": 0.06684408808289542,
+        "shape": "diagonal_0.5"
+      }
+    },
+    {
+      "held_out_donor": "SFC856-03-04",
+      "file": "models/SFC856-03-04.npz",
+      "parameters": {
+        "enabled": true,
+        "rho": 1.0,
+        "penalty": 1.0,
+        "amplitude": 1.0,
+        "inner_mse": 0.06328328958216549,
+        "shape": "diagonal_0.5"
+      }
+    }
+  ],
+  "source_files": [
+    {
+      "source": "14_response_stage9/reports/method_summary.csv",
+      "file": "stimulation_method_summary.csv",
+      "sha256": "4827e15e56b79dc957d000464ea182984b5470d0b67cc1497318fdc7fbf3455e"
+    },
+    {
+      "source": "14_response_stage9/reports/donor_metrics.csv",
+      "file": "stimulation_donor_metrics.csv",
+      "sha256": "24824cb82360fc8ed4319c0288e45e57f0d6fdf821d887fcdbe79015bcffba59"
+    },
+    {
+      "source": "14_response_stage9/reports/donor_condition_metrics.csv",
+      "file": "stimulation_donor_condition_metrics.csv",
+      "sha256": "48796b45b4b0b0372699b6cb4509ec734f5609925be4e7eb6e4e6b745b6ccf54"
+    },
+    {
+      "source": "14_response_stage9/reports/paired_comparisons.csv",
+      "file": "stimulation_paired_comparisons.csv",
+      "sha256": "38643b0f1b3978954fc91fda208833e10a263a9116ff844587f2cc70372a9ab5"
+    },
+    {
+      "source": "14_response_stage9/reports/budget_effect_summary.csv",
+      "file": "stimulation_budget_effect_summary.csv",
+      "sha256": "c5e4bab84bcce30b43e67a45089de44ed69aa303af3b21c607a7e3a383b5475c"
+    },
+    {
+      "source": "11_response_stage6/reports/pbmc_method_summary.csv",
+      "file": "pbmc_method_summary.csv",
+      "sha256": "31933fda96677f6efb5de00225ee2469a1bfbfe87d3662be5500816e44f8f566"
+    },
+    {
+      "source": "11_response_stage6/reports/pbmc_donor_metrics.csv",
+      "file": "pbmc_donor_metrics.csv",
+      "sha256": "938a5b3c2d09aa844629ab57999fb484e3ad7785667498320ede539ec99680b9"
+    },
+    {
+      "source": "11_response_stage6/reports/microglia_method_summary.csv",
+      "file": "microglia_method_summary.csv",
+      "sha256": "d72962998ab42424c07aeafb5251ca6eac9f9910ebbce456b3d32743279e507e"
+    },
+    {
+      "source": "11_response_stage6/reports/microglia_target_metrics.csv",
+      "file": "microglia_target_metrics.csv",
+      "sha256": "4c68fe4d5f38f6e6b9f8055c57891e13d390fbf372616b69148ff682cf2f199f"
+    },
+    {
+      "source": "12_response_stage7/classical/SFC180-01-01/condition_interaction.npz",
+      "file": "models/SFC180-01-01.npz",
+      "sha256": "d05b9e7518d2ef87bceb522b62f91eef18cc4d66e7d7b556694853844a216804"
+    },
+    {
+      "source": "12_response_stage7/classical/SFC841-03-01/condition_interaction.npz",
+      "file": "models/SFC841-03-01.npz",
+      "sha256": "72c3e1ebae92226d6465c378f22aa7ebdfe37328c1e60f79bbd6fc695038d687"
+    },
+    {
+      "source": "12_response_stage7/classical/SFC854-03-02/condition_interaction.npz",
+      "file": "models/SFC854-03-02.npz",
+      "sha256": "0522c184695a93215874f9d74b83f43d83d3d912320f747633be41307169f213"
+    },
+    {
+      "source": "12_response_stage7/classical/SFC856-03-04/condition_interaction.npz",
+      "file": "models/SFC856-03-04.npz",
+      "sha256": "aed1938882ce2c3646e023f06e055a96ab743eccf8bfbeeaf6e14e42ac920b9a"
+    },
+    {
+      "source": "15_Figure_Library_20260926/03_Plot_Data/E01_ATPgS_24h_gene_concordance.csv",
+      "derived_file": "gene_predictions.csv.gz",
+      "sha256": "183097fe880817d5d014c7dbc1e96b3eecf6945fb55ea69aa30bec81f1ae3c5b"
+    },
+    {
+      "source": "15_Figure_Library_20260926/03_Plot_Data/E02_LPSIFNg_24h_gene_concordance.csv",
+      "derived_file": "gene_predictions.csv.gz",
+      "sha256": "5b2471e295fe310c1ceeb50cbf336cca211593596ec122afa51ef915e9015c8f"
+    },
+    {
+      "source": "15_Figure_Library_20260926/03_Plot_Data/E03_LPSIFNg_48h_gene_concordance.csv",
+      "derived_file": "gene_predictions.csv.gz",
+      "sha256": "459db8aff062ccc04d2b50ffcd59d068880e013cab8245770e6405580d925e43"
+    },
+    {
+      "source": "15_Figure_Library_20260926/03_Plot_Data/E04_LPSIFNg_48h_ATPgS_24h_gene_concordance.csv",
+      "derived_file": "gene_predictions.csv.gz",
+      "sha256": "3222eed7b5a7902fa47d8e1519bf93f088783e9b88d7b789a7e6f9c75a8bd03f"
+    },
+    {
+      "source": "15_Figure_Library_20260926/03_Plot_Data/E05_PGE2_24h_gene_concordance.csv",
+      "derived_file": "gene_predictions.csv.gz",
+      "sha256": "32f24f96ea9aae1cd89a1e761243dd0b7dbc3736700cecd56326ca07cff00402"
+    },
+    {
+      "source": "15_Figure_Library_20260926/03_Plot_Data/E06_PGE2_48h_gene_concordance.csv",
+      "derived_file": "gene_predictions.csv.gz",
+      "sha256": "8c13c9e29156c3085d848afe06cbed85491b3372425721653eb397b394bb634c"
+    },
+    {
+      "source": "15_Figure_Library_20260926/03_Plot_Data/E07_PGE2_48h_ATPgS_24h_gene_concordance.csv",
+      "derived_file": "gene_predictions.csv.gz",
+      "sha256": "14bc5de98ff463a117b3c359c0c40cda7c46d2f429a6c74896fb13dbd7232a39"
+    },
+    {
+      "source": "15_Figure_Library_20260926/02_Advanced/Architecture/X03_baseline_context_response_architecture.pdf",
+      "file": "gallery/X03.pdf",
+      "sha256": "e9f45aaa285b6588838afdfe3b7aaa6b7c0346e458cdc4e308e65ecd5527653e"
+    },
+    {
+      "source": "15_Figure_Library_20260926/02_Advanced/Architecture/X03_baseline_context_response_architecture.png",
+      "file": "gallery/X03.png",
+      "sha256": "6775a90f813e1dfe231505a387cb66e6ab3eb72eff07efdab6df8e3485be6105"
+    },
+    {
+      "source": "15_Figure_Library_20260926/02_Advanced/Architecture/X03_baseline_context_response_architecture.svg",
+      "file": "gallery/X03.svg",
+      "sha256": "0ef237c847046348bdbd028506301ba808d722f20f3e4fced2aa7d72535b2caa"
+    },
+    {
+      "source": "15_Figure_Library_20260926/02_Advanced/Multidimensional/R13_mean_distribution_tradeoff.pdf",
+      "file": "gallery/R13.pdf",
+      "sha256": "3a81b7badd5edd871d09e1052a82a6dcfe185a0201addc9563d3c8413f33af5d"
+    },
+    {
+      "source": "15_Figure_Library_20260926/02_Advanced/Multidimensional/R13_mean_distribution_tradeoff.png",
+      "file": "gallery/R13.png",
+      "sha256": "d987aa4f29cfee25342ba189208531f0fe84e648c5adc43bf6e0affef8ffc5b2"
+    },
+    {
+      "source": "15_Figure_Library_20260926/02_Advanced/Multidimensional/R13_mean_distribution_tradeoff.svg",
+      "file": "gallery/R13.svg",
+      "sha256": "06ff1ec6639a064721c6a348a31b1f882d3d3950064ec52c4e68603e83b1b6a3"
+    },
+    {
+      "source": "15_Figure_Library_20260926/02_Advanced/Stimulus_resolution/C01_delta_mse_condition_matrix.pdf",
+      "file": "gallery/C01.pdf",
+      "sha256": "5d9038995df4d16ee7f617b4666bfaa24c24ee1393fe7d24d884d487d046c8b7"
+    },
+    {
+      "source": "15_Figure_Library_20260926/02_Advanced/Stimulus_resolution/C01_delta_mse_condition_matrix.png",
+      "file": "gallery/C01.png",
+      "sha256": "d4e692334f1fa293bf3f6330cd9107adff3c4d6e4dfb8058a043c493f892dda2"
+    },
+    {
+      "source": "15_Figure_Library_20260926/02_Advanced/Stimulus_resolution/C01_delta_mse_condition_matrix.svg",
+      "file": "gallery/C01.svg",
+      "sha256": "4d3e8e6b42cd267b5e38f1191e7db2a2dceb1e2dd8f757f4f69779030ddfb9b2"
+    },
+    {
+      "source": "15_Figure_Library_20260926/02_Advanced/Gene_resolved/E12_condition_mean_delta_donor_condition_effect.pdf",
+      "file": "gallery/E12.pdf",
+      "sha256": "8c4e912aea96f1a9912f314a6f4fba3c3895f34e09a1d78310bb42e78dbed3f7"
+    },
+    {
+      "source": "15_Figure_Library_20260926/02_Advanced/Gene_resolved/E12_condition_mean_delta_donor_condition_effect.png",
+      "file": "gallery/E12.png",
+      "sha256": "a2446cb5dd6a7ec22f8494a03926aad0d2f4bdf8c6d27756dacacc4bbf0e6d4b"
+    },
+    {
+      "source": "15_Figure_Library_20260926/02_Advanced/Gene_resolved/E12_condition_mean_delta_donor_condition_effect.svg",
+      "file": "gallery/E12.svg",
+      "sha256": "e9995cb1dc7e6e3fc3e3b38ef1f26612d725a62b0797792c42ebf6f03dc610a7"
+    },
+    {
+      "source": "15_Figure_Library_20260926/02_Advanced/Spatial_atlases/A04_spatial_progression_atlas_1.pdf",
+      "file": "gallery/A04.pdf",
+      "sha256": "81b5bd38f7fb3810836797b4433dc6d97fe12c534a2b94e6d271a043696ec426"
+    },
+    {
+      "source": "15_Figure_Library_20260926/02_Advanced/Spatial_atlases/A04_spatial_progression_atlas_1.png",
+      "file": "gallery/A04.png",
+      "sha256": "1c948f427255af69293c1fd31d972e355bbd4d47d85272244593d2207ea4757a"
+    },
+    {
+      "source": "15_Figure_Library_20260926/02_Advanced/Spatial_atlases/A04_spatial_progression_atlas_1.svg",
+      "file": "gallery/A04.svg",
+      "sha256": "6a996148a4af1404a1c2fc041b5a4417424af6b7760babdffdf07d58edf52776"
+    },
+    {
+      "source": "15_Figure_Library_20260926/02_Advanced/Multidimensional/B13_mean_distribution_tradeoff.pdf",
+      "file": "gallery/B13.pdf",
+      "sha256": "e4ea18b8752f675c84c5c00659c5124b0a865592ae7f85f2559fedde811987cc"
+    },
+    {
+      "source": "15_Figure_Library_20260926/02_Advanced/Multidimensional/B13_mean_distribution_tradeoff.png",
+      "file": "gallery/B13.png",
+      "sha256": "1c1c2d77fca0c49491c1bc0f1f414a5714a1ab2cab4368e3f2c497f1b9faaed2"
+    },
+    {
+      "source": "15_Figure_Library_20260926/02_Advanced/Multidimensional/B13_mean_distribution_tradeoff.svg",
+      "file": "gallery/B13.svg",
+      "sha256": "e1696fa551cf6688acee3e948f4ece3820c6c4160d0b3829192dbec861dda492"
+    },
+    {
+      "source": "15_Figure_Library_20260926/02_Advanced/Multidimensional/G13_mean_distribution_tradeoff.pdf",
+      "file": "gallery/G13.pdf",
+      "sha256": "82631669072a4ce3332c9f6613792f5f5b55fb61953056604abfabfb4855840a"
+    },
+    {
+      "source": "15_Figure_Library_20260926/02_Advanced/Multidimensional/G13_mean_distribution_tradeoff.png",
+      "file": "gallery/G13.png",
+      "sha256": "c732cd4cfa55ec5347ef7de51346e1438d9cd82406cc717a79cfd0b6f6d1ab8a"
+    },
+    {
+      "source": "15_Figure_Library_20260926/02_Advanced/Multidimensional/G13_mean_distribution_tradeoff.svg",
+      "file": "gallery/G13.svg",
+      "sha256": "dd333ae8bfb5f42269705e5ac8e18ecabd71d779b4d5586988e4dc53f57e180a"
+    }
+  ],
+  "gene_prediction_sha256": "fe98f1b0796bd542963bb730ee4f0544c9bec0414d5d52ab099aabe6f4c4f8ba",
+  "raw_individual_cells_included": false,
+  "accessions": [
+    "GSE186301",
+    "GSE96583",
+    "GSE178317"
+  ],
+  "model_scope": "Known-condition human population response; not a spatial response model",
+  "aggregation": "Seeds within donor-condition; conditions within donor; donors equally weighted. CRISPRi uses targets, not donors."
+}

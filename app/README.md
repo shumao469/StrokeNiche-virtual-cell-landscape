@@ -1,4 +1,23 @@
-# Interactive perturbation explorer
+# StrokeNiche interactive models
+
+Version 0.4.0 keeps the original explorer and adds two pages in the sidebar:
+
+- **Response evidence:** all frozen comparisons for three public measured-response
+  tasks, test-unit filters, gene-level observations/predictions, CSV exports and
+  seven PDF/SVG figure downloads. No upload is needed.
+- **Baseline response predictor:** live inference with four frozen donor-holdout
+  models. It offers a clearly labelled training-centroid demonstration, or accepts
+  a CSV of human baseline cells with the selected exact 500-gene panel. Baseline
+  input and one known stimulus/time condition are sufficient. No outcome file is
+  read during inference. This model cannot infer arbitrary new genes or drugs.
+
+The two CSVs described below belong only to the original precomputed-proxy mode;
+they are not prerequisites for the new evidence page or predictor demonstration.
+
+See [response model definitions](../docs/RESPONSE_MODEL_CARD.md). Public hosting is
+not configured; `http://127.0.0.1:8501` is a machine-local address.
+
+## Original precomputed-proxy explorer
 
 The Streamlit app shows how an uploaded, precomputed candidate gene/pathway or
 target-bridged drug-mechanism effect changes virtual-cell state scores across

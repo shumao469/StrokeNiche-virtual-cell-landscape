@@ -1,6 +1,7 @@
 """Reusable, data-agnostic components of the StrokeNiche virtual-cell workflow."""
 
 from .classifier import ExpressionCounterfactualModel
+from .population_response import ContextResponse
 from .landscape import LandscapeGrid, smooth_to_grid
 from .context import build_section_knn_operator, make_context_design
 from .operators import (
@@ -16,6 +17,7 @@ from .response import (
 )
 
 __all__ = [
+    "ContextResponse",
     "ExpressionCounterfactualModel",
     "LandscapeGrid",
     "MonotoneUpOperator",
@@ -30,4 +32,4 @@ __all__ = [
     "smooth_to_grid",
 ]
 
-__version__ = "0.3.0"
+__version__ = "0.4.0"

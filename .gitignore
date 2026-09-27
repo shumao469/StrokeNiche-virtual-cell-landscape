@@ -38,3 +38,6 @@ __pycache__/
 *.log
 *.split_report.json
 .DS_Store
+
+# Audited small public-data-derived response checkpoints, not raw cell matrices.
+!assets/response_release/models/*.npz

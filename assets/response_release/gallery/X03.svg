@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="802.8pt" height="500.4pt" viewBox="0 0 802.8 500.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-09-26T23:38:13.291243</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 500.4 
+L 802.8 500.4 
+L 802.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 26.28 181.08 
+L 186.12 181.08 
+Q 191.88 181.08 191.88 175.32 
+L 191.88 75.96 
+Q 191.88 70.2 186.12 70.2 
+L 26.28 70.2 
+Q 20.52 70.2 20.52 75.96 
+L 20.52 175.32 
+Q 20.52 181.08 26.28 181.08 
+z
+" clip-path="url(#pfe53137ac6)" style="fill: #ffffff; stroke: #3976a8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 220.68 181.08 
+L 380.52 181.08 
+Q 386.28 181.08 386.28 175.32 
+L 386.28 75.96 
+Q 386.28 70.2 380.52 70.2 
+L 220.68 70.2 
+Q 214.92 70.2 214.92 75.96 
+L 214.92 175.32 
+Q 214.92 181.08 220.68 181.08 
+z
+" clip-path="url(#pfe53137ac6)" style="fill: #ffffff; stroke: #3976a8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 415.08 181.08 
+L 582.12 181.08 
+Q 587.88 181.08 587.88 175.32 
+L 587.88 75.96 
+Q 587.88 70.2 582.12 70.2 
+L 415.08 70.2 
+Q 409.32 70.2 409.32 75.96 
+L 409.32 175.32 
+Q 409.32 181.08 415.08 181.08 
+z
+" clip-path="url(#pfe53137ac6)" style="fill: #ffffff; stroke: #168b83; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 616.68 181.08 
+L 772.92 181.08 
+Q 778.68 181.08 778.68 175.32 
+L 778.68 75.96 
+Q 778.68 70.2 772.92 70.2 
+L 616.68 70.2 
+Q 610.92 70.2 610.92 75.96 
+L 610.92 175.32 
+Q 610.92 181.08 616.68 181.08 
+z
+" clip-path="url(#pfe53137ac6)" style="fill: #ffffff; stroke: #168b83; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 190.999951 126.36 
+Q 202.319876 126.36 212.521767 126.36 
+" clip-path="url(#pfe53137ac6)" style="fill: none; stroke: #8995a0; stroke-linecap: round"/>
+    <path d="M 208.121767 124.16 
+L 212.521767 126.36 
+L 208.121767 128.56 
+z
+" clip-path="url(#pfe53137ac6)" style="fill: #8995a0; stroke: #8995a0; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 385.399951 126.36 
+Q 396.719876 126.36 406.921767 126.36 
+" clip-path="url(#pfe53137ac6)" style="fill: none; stroke: #8995a0; stroke-linecap: round"/>
+    <path d="M 402.521767 124.16 
+L 406.921767 126.36 
+L 402.521767 128.56 
+z
+" clip-path="url(#pfe53137ac6)" style="fill: #8995a0; stroke: #8995a0; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 586.999951 126.36 
+Q 598.319876 126.36 608.521767 126.36 
+" clip-path="url(#pfe53137ac6)" style="fill: none; stroke: #8995a0; stroke-linecap: round"/>
+    <path d="M 604.121767 124.16 
+L 608.521767 126.36 
+L 604.121767 128.56 
+z
+" clip-path="url(#pfe53137ac6)" style="fill: #8995a0; stroke: #8995a0; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 26.28 325.08 
+L 186.12 325.08 
+Q 191.88 325.08 191.88 319.32 
+L 191.88 230.04 
+Q 191.88 224.28 186.12 224.28 
+L 26.28 224.28 
+Q 20.52 224.28 20.52 230.04 
+L 20.52 319.32 
+Q 20.52 325.08 26.28 325.08 
+z
+" clip-path="url(#pfe53137ac6)" style="fill: #ffffff; stroke: #168b83; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 220.68 325.08 
+L 466.92 325.08 
+Q 472.68 325.08 472.68 319.32 
+L 472.68 230.04 
+Q 472.68 224.28 466.92 224.28 
+L 220.68 224.28 
+Q 214.92 224.28 214.92 230.04 
+L 214.92 319.32 
+Q 214.92 325.08 220.68 325.08 
+z
+" clip-path="url(#pfe53137ac6)" style="fill: #ffffff; stroke: #168b83; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 501.48 325.08 
+L 772.92 325.08 
+Q 778.68 325.08 778.68 319.32 
+L 778.68 230.04 
+Q 778.68 224.28 772.92 224.28 
+L 501.48 224.28 
+Q 495.72 224.28 495.72 230.04 
+L 495.72 319.32 
+Q 495.72 325.08 501.48 325.08 
+z
+" clip-path="url(#pfe53137ac6)" style="fill: #ffffff; stroke: #168b83; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 191.002852 277.56 
+Q 201.961472 277.56 211.802058 277.56 
+" clip-path="url(#pfe53137ac6)" style="fill: none; stroke: #8995a0; stroke-linecap: round"/>
+    <path d="M 207.402058 275.36 
+L 211.802058 277.56 
+L 207.402058 279.76 
+z
+" clip-path="url(#pfe53137ac6)" style="fill: #8995a0; stroke: #8995a0; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 471.802852 277.56 
+Q 482.761472 277.56 492.602058 277.56 
+" clip-path="url(#pfe53137ac6)" style="fill: none; stroke: #8995a0; stroke-linecap: round"/>
+    <path d="M 488.202058 275.36 
+L 492.602058 277.56 
+L 488.202058 279.76 
+z
+" clip-path="url(#pfe53137ac6)" style="fill: #8995a0; stroke: #8995a0; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 441 183.08127 
+Q 441 202.681093 441 221.162882 
+" clip-path="url(#pfe53137ac6)" style="fill: none; stroke: #168b83; stroke-linecap: round"/>
+    <path d="M 443.2 216.762882 
+L 441 221.162882 
+L 438.8 216.762882 
+z
+" clip-path="url(#pfe53137ac6)" style="fill: #168b83; stroke: #168b83; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 694.44 183.08127 
+Q 694.44 202.681093 694.44 221.162882 
+" clip-path="url(#pfe53137ac6)" style="fill: none; stroke: #168b83; stroke-linecap: round"/>
+    <path d="M 696.64 216.762882 
+L 694.44 221.162882 
+L 692.24 216.762882 
+z
+" clip-path="url(#pfe53137ac6)" style="fill: #168b83; stroke: #168b83; stroke-linecap: round"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 26.28 466.92 
+L 380.52 466.92 
+Q 386.28 466.92 386.28 461.16 
+L 386.28 360.36 
+Q 386.28 354.6 380.52 354.6 
+L 26.28 354.6 
+Q 20.52 354.6 20.52 360.36 
+L 20.52 461.16 
+Q 20.52 466.92 26.28 466.92 
+z
+" clip-path="url(#pfe53137ac6)" style="fill: #ffffff; stroke: #8562a6; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 415.08 466.92 
+L 772.92 466.92 
+Q 778.68 466.92 778.68 461.16 
+L 778.68 360.36 
+Q 778.68 354.6 772.92 354.6 
+L 415.08 354.6 
+Q 409.32 354.6 409.32 360.36 
+L 409.32 461.16 
+Q 409.32 466.92 415.08 466.92 
+z
+" clip-path="url(#pfe53137ac6)" style="fill: #ffffff; stroke: #ce7941; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 639 327.079951 
+Q 639 339.84056 639 351.483134 
+" clip-path="url(#pfe53137ac6)" style="fill: none; stroke: #ce7941; stroke-linecap: round"/>
+    <path d="M 641.2 347.083134 
+L 639 351.483134 
+L 636.8 347.083134 
+z
+" clip-path="url(#pfe53137ac6)" style="fill: #ce7941; stroke: #ce7941; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Arial'; text-anchor: start; fill: #25313c" x="23.4" y="24.84" transform="rotate(-0 23.4 24.84)">Baseline-context-conditioned response prediction</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start; fill: #3976a8" x="23.4" y="51.48" transform="rotate(-0 23.4 51.48)">TRAINING  |  fitting samples only</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial'; text-anchor: start; fill: #3976a8" x="32.76" y="94.752246" transform="rotate(-0 32.76 94.752246)">Observed populations</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8px; font-family: 'Arial'; fill: #25313c" transform="translate(32.76 121.818984)">Baseline controls + responses</text>
+    <text style="font-size: 8px; font-family: 'Arial'; fill: #25313c" transform="translate(32.76 133.080703)">Known conditions; sample IDs</text>
+    <text style="font-size: 8px; font-family: 'Arial'; fill: #25313c" transform="translate(32.76 144.307422)">500 training-selected genes</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial'; text-anchor: start; fill: #3976a8" x="227.16" y="94.752246" transform="rotate(-0 227.16 94.752246)">Response anchor</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8px; font-family: 'Arial'; fill: #25313c" transform="translate(227.16 121.820859)">Condition-wise mean change</text>
+    <text style="font-size: 8px; font-family: 'Arial'; fill: #25313c" transform="translate(227.16 133.033828)">Baseline centring and scaling</text>
+    <text style="font-size: 8px; font-family: 'Arial'; fill: #25313c" transform="translate(227.16 144.391172)">Sample-balanced residuals</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial'; text-anchor: start; fill: #168b83" x="421.56" y="94.752246" transform="rotate(-0 421.56 94.752246)">Context kernel</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8px; font-family: 'Arial'; fill: #25313c" transform="translate(421.56 121.867734)">Shared baseline-state map</text>
+    <text style="font-size: 8px; font-family: 'Arial'; fill: #25313c" transform="translate(421.56 133.129453)">Condition-specific interaction</text>
+    <text style="font-size: 8px; font-family: 'Arial'; fill: #25313c" transform="translate(421.56 144.295547)">Weighted ridge solution</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial'; text-anchor: start; fill: #168b83" x="623.16" y="94.752246" transform="rotate(-0 623.16 94.752246)">Frozen parameters</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8px; font-family: 'Arial'; fill: #25313c" transform="translate(623.16 121.818984)">Amplitude and shape</text>
+    <text style="font-size: 8px; font-family: 'Arial'; fill: #25313c" transform="translate(623.16 133.033828)">Interaction and ridge penalty</text>
+    <text style="font-size: 8px; font-family: 'Arial'; fill: #25313c" transform="translate(623.16 144.344297)">Training-fitted gene ordering</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 9px; font-family: 'Arial'; text-anchor: start; fill: #168b83" x="23.4" y="207.72" transform="rotate(-0 23.4 207.72)">PREDICTION  |  baseline inputs and known condition</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial'; text-anchor: start; fill: #168b83" x="32.76" y="248.832246" transform="rotate(-0 32.76 248.832246)">Query population</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8px; font-family: 'Arial'; fill: #25313c" transform="translate(32.76 275.898984)">Baseline expression matrix</text>
+    <text style="font-size: 8px; font-family: 'Arial'; fill: #25313c" transform="translate(32.76 287.113828)">Matching gene IDs and species</text>
+    <text style="font-size: 8px; font-family: 'Arial'; fill: #25313c" transform="translate(32.76 298.424297)">Known stimulus / target</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial'; text-anchor: start; fill: #168b83" x="227.16" y="248.832246" transform="rotate(-0 227.16 248.832246)">Context-adjusted response mean</text>
+   </g>
+   <g id="text_15">
+    <!-- $\widehat{\mu}_{qt}=[\bar{x}_q+\alpha(\bar{\delta}_t+k_{qt}^{\mathsf{T}}A)]_{+}$ -->
+    <g style="fill: #25313c" transform="translate(227.16 275.830859)">
+     <text>
+      <tspan x="5.96875" y="-2.873438" style="font-size: 5.201597px; font-family: 'STIXSizeTwoSym'; fill: #25313c">̂</tspan>
+      <tspan x="0" y="-0.420313" style="font-style: oblique; font-size: 8px; font-family: 'DejaVu Sans'; fill: #25313c">μ</tspan>
+      <tspan x="24.076953" y="-0.420313" style="font-style: oblique; font-size: 8px; font-family: 'DejaVu Sans'; fill: #25313c">x</tspan>
+      <tspan x="42.481641" y="-0.420313" style="font-style: oblique; font-size: 8px; font-family: 'DejaVu Sans'; fill: #25313c">α</tspan>
+      <tspan x="50.876172" y="-0.420313" style="font-style: oblique; font-size: 8px; font-family: 'DejaVu Sans'; fill: #25313c">δ</tspan>
+      <tspan x="68.082031" y="-0.420313" style="font-style: oblique; font-size: 8px; font-family: 'DejaVu Sans'; fill: #25313c">k</tspan>
+      <tspan x="78.683984" y="-0.420313" style="font-style: oblique; font-size: 8px; font-family: 'DejaVu Sans'; fill: #25313c">A</tspan>
+      <tspan x="5.166406" y="1.531562" style="font-style: oblique; font-size: 5.6px; font-family: 'DejaVu Sans'; fill: #25313c">q</tspan>
+      <tspan x="8.721094" y="1.531562" style="font-style: oblique; font-size: 5.6px; font-family: 'DejaVu Sans'; fill: #25313c">t</tspan>
+      <tspan x="28.887891" y="0.779684" style="font-style: oblique; font-size: 5.6px; font-family: 'DejaVu Sans'; fill: #25313c">q</tspan>
+      <tspan x="55.847266" y="0.779684" style="font-style: oblique; font-size: 5.6px; font-family: 'DejaVu Sans'; fill: #25313c">t</tspan>
+      <tspan x="72.714844" y="2.017187" style="font-style: oblique; font-size: 5.6px; font-family: 'DejaVu Sans'; fill: #25313c">q</tspan>
+      <tspan x="76.269531" y="2.017187" style="font-style: oblique; font-size: 5.6px; font-family: 'DejaVu Sans'; fill: #25313c">t</tspan>
+      <tspan x="12.694141" y="-0.420313" style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #25313c">=</tspan>
+      <tspan x="20.955859" y="-0.420313" style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #25313c">[</tspan>
+      <tspan x="29.416797" y="-0.404688" style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #25313c">̄</tspan>
+      <tspan x="34.219922" y="-0.420313" style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #25313c">+</tspan>
+      <tspan x="47.755078" y="-0.420313" style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #25313c">(</tspan>
+      <tspan x="56.256055" y="-1.967188" style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #25313c">̄</tspan>
+      <tspan x="59.820312" y="-0.420313" style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #25313c">+</tspan>
+      <tspan x="84.156641" y="-0.420313" style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #25313c">)</tspan>
+      <tspan x="87.277734" y="-0.420313" style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #25313c">]</tspan>
+      <tspan x="73.310573" y="-3.920313" style="font-size: 5.6px; font-family: 'DejaVu Sans'; fill: #25313c">T</tspan>
+      <tspan x="90.475391" y="0.779684" style="font-size: 5.6px; font-family: 'DejaVu Sans'; fill: #25313c">+</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial'; text-anchor: start; fill: #168b83" x="507.96" y="248.832246" transform="rotate(-0 507.96 248.832246)">Population distribution</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8px; font-family: 'Arial'; fill: #25313c" transform="translate(507.96 276.647109)">Baseline-centred cell variation</text>
+    <text style="font-size: 8px; font-family: 'Arial'; fill: #25313c" transform="translate(507.96 287.162578)">Identity / diagonal shape transform</text>
+    <text style="font-size: 8px; font-family: 'Arial'; fill: #25313c" transform="translate(507.96 298.375547)">Non-negative projection at the predicted mean</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial'; text-anchor: start; fill: #8562a6" x="32.76" y="379.152246" transform="rotate(-0 32.76 379.152246)">Nested selection</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8px; font-family: 'Arial'; fill: #25313c" transform="translate(32.76 406.223359)">Outer donor / sgRNA split → inner validation → refit</text>
+    <text style="font-size: 8px; font-family: 'Arial'; fill: #25313c" transform="translate(32.76 417.482578)">Baseline-only feature selection within each fitting split</text>
+    <text style="font-size: 8px; font-family: 'Arial'; fill: #25313c" transform="translate(32.76 428.744297)">Group-balanced mean error; distribution endpoint evaluated separately</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Arial'; text-anchor: start; fill: #ce7941" x="421.56" y="379.152246" transform="rotate(-0 421.56 379.152246)">Measured response evaluation</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8px; font-family: 'Arial'; fill: #25313c" transform="translate(421.56 406.220859)">Response-mean MSE • change-direction cosine</text>
+    <text style="font-size: 8px; font-family: 'Arial'; fill: #25313c" transform="translate(421.56 417.482578)">Normalised energy distance • negative-prediction fraction</text>
+    <text style="font-size: 8px; font-family: 'Arial'; fill: #25313c" transform="translate(421.56 428.744297)">Compare all methods on matched held-out groups and genes</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pfe53137ac6">
+   <rect x="5.4" y="5.4" width="792" height="489.6"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -11,3 +11,6 @@
 *.sh text eol=lf
 *.bat text eol=crlf
 *.png binary
+# Frozen scientific artifacts retain byte-level SHA-256 identity across platforms.
+assets/response_release/** -text
+assets/response_release/gallery/*.svg -diff
