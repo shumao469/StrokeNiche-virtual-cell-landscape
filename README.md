@@ -1,4 +1,4 @@
-# StrokeNiche virtual-cell landscape
+# StrokeNiche
 
 **Spatial gene-programme sensitivity and baseline-conditioned response modelling**
 
