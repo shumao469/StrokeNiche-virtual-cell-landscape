@@ -33,6 +33,12 @@ There is no public Streamlit deployment recorded in this repository. Launch loca
 with the command below or deploy this same entry point on an approved host. A GitHub
 push updates app code; it does not by itself create a hosted URL.
 
+For Streamlit Community Cloud, choose this repository's `main` branch and set the
+entry point to `app/perturbation_explorer.py`. The app-specific
+`app/requirements.txt` installs the visualizer dependencies. Deploying requires
+a connected Streamlit Community Cloud account; the resulting URL is assigned by
+the hosting service.
+
 ## Spatial sensitivity release 0.3.0
 
 Version 0.3.0 adds the transparent StrokeNiche spatial-context extension and the
@@ -151,7 +157,7 @@ before interpreting outputs.
 
 ## Data
 
-No patient-level, study-level, model-checkpoint, or large result data are included.
+The release includes four compact donor-held-out response checkpoints and accompanying benchmark and example data. The full source datasets are available through the accessions listed in the response release documentation.
 The inherited bulk code/figure/table manifests and `release_summary.json` are
 historical inventories, not current reconstruction guarantees; see
 [`docs/HISTORICAL_MANIFEST_NOTICE.md`](docs/HISTORICAL_MANIFEST_NOTICE.md). Use the
