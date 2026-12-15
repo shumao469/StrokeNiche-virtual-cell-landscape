@@ -1,4 +1,19 @@
 # StrokeNiche
+
+## Windows desktop download
+
+**[Download StrokeNiche for Windows x64](https://github.com/shumao469/StrokeNiche-virtual-cell-landscape/releases/download/windows-v0.4.0/StrokeNiche-Setup-0.4.0-Windows-x64.exe)** · [Release notes and files](https://github.com/shumao469/StrokeNiche-virtual-cell-landscape/releases/tag/windows-v0.4.0)
+
+1. Download and double-click the installer. Follow the Windows setup wizard.
+2. Open **StrokeNiche** from the Start menu or the optional desktop shortcut.
+3. The interface opens in your browser on your own computer. Close the StrokeNiche control window to stop the local service.
+
+The installer includes Python, dependencies and the released model assets. No separate Python installation is needed. It includes the perturbation explorer, response evidence and frozen baseline response predictor. The full training pipeline is outside this installer.
+
+The development installer is unsigned, so Windows may show an unknown-publisher notice. Verify the download using [SHA256SUMS.txt](https://github.com/shumao469/StrokeNiche-virtual-cell-landscape/releases/download/windows-v0.4.0/SHA256SUMS.txt). See the [installation notes](https://github.com/shumao469/StrokeNiche-virtual-cell-landscape/releases/download/windows-v0.4.0/Install-Notes.txt) for details.
+
+## Research code and web interface
+
 https://strokeniche-perturbation.streamlit.app/
 **Spatial gene-programme sensitivity and baseline-conditioned response modelling**
 <img width="2880" height="1502" alt="image" src="https://github.com/user-attachments/assets/5383b89d-8d89-42bb-89d4-bc362bc977ca" />
@@ -29,8 +44,7 @@ stroke-treatment efficacy prediction are not supported by these checkpoints.
 Read the [response model card and equations](docs/RESPONSE_MODEL_CARD.md) and
 [source and reproduction notes](docs/RESPONSE_RELEASE.md).
 
-There is no public Streamlit deployment recorded in this repository. Launch locally
-with the command below or deploy this same entry point on an approved host. A GitHub
+Launch locally with the command below or deploy this same entry point on an approved host. A GitHub
 push updates app code; it does not by itself create a hosted URL.
 
 For Streamlit Community Cloud, choose this repository's `main` branch and set the
