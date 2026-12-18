@@ -10,8 +10,6 @@
 
 The installer includes Python, dependencies and the released model assets. No separate Python installation is needed. It includes the perturbation explorer, response evidence and frozen baseline response predictor. The full training pipeline is outside this installer.
 
-The development installer is unsigned, so Windows may show an unknown-publisher notice. Verify the download using [SHA256SUMS.txt](https://github.com/shumao469/StrokeNiche-virtual-cell-landscape/releases/download/windows-v0.4.0/SHA256SUMS.txt). See the [installation notes](https://github.com/shumao469/StrokeNiche-virtual-cell-landscape/releases/download/windows-v0.4.0/Install-Notes.txt) for details.
-
 ## Research code and web interface
 
 https://strokeniche-perturbation.streamlit.app/
